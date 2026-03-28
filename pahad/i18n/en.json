@@ -1,0 +1,103 @@
+{
+  "brand": "Pahad",
+  "tagline": "Mental Health Early Warning",
+  "disclaimer": "Pahad is a decision-support tool. It does not diagnose mental health conditions. All data is used to support community health screening only.",
+  "login": {
+    "title": "Sign In to Pahad",
+    "email": "Email Address",
+    "password": "Password",
+    "submit": "Sign In",
+    "or": "or",
+    "google": "Continue with Google",
+    "error": "Invalid credentials. Please try again."
+  },
+  "nav": {
+    "home": "Home",
+    "newVisit": "New Visit",
+    "history": "History",
+    "dashboard": "Dashboard",
+    "flagged": "Flagged",
+    "households": "Households",
+    "signOut": "Sign Out"
+  },
+  "chw": {
+    "welcome": "Welcome back",
+    "assignedHouseholds": "Assigned Households",
+    "startVisit": "Start New Visit",
+    "recentVisits": "Recent Visits",
+    "noHouseholds": "No households assigned yet.",
+    "noVisits": "No visits yet. Your completed visits will appear here.",
+    "household": "Household",
+    "lastVisit": "Last visit",
+    "score": "Score",
+    "viewAll": "View All"
+  },
+  "visit": {
+    "title": "New Visit",
+    "selectHousehold": "Select Household",
+    "questions": "Screening Questions",
+    "signals": {
+      "sleep_disturbance":    "Sleep Disturbance",
+      "appetite_change":      "Appetite Change",
+      "social_withdrawal":    "Social Withdrawal",
+      "trauma_or_loss":       "Recent Trauma or Loss",
+      "reduced_activity":     "Reduced Daily Activity",
+      "hopelessness":         "Expressions of Hopelessness",
+      "substance_use":        "Substance Use",
+      "self_harm_indicators": "Self-Harm Indicators"
+    },
+    "options": {
+      "0": "None",
+      "1": "Mild",
+      "2": "Severe"
+    },
+    "notes": "Additional Notes (optional)",
+    "submit": "Submit & Score",
+    "syncing": "Syncing…",
+    "result": "Screening Result",
+    "explanation": "Explanation",
+    "backHome": "Back to Home",
+    "viewDetails": "View Full Details"
+  },
+  "history": {
+    "title": "Visit History",
+    "empty": "No visits yet. Your completed visits will appear here."
+  },
+  "supervisor": {
+    "title": "District Overview",
+    "totalHouseholds": "Total Households",
+    "highRisk": "High / Critical",
+    "avgScore": "Avg. Score",
+    "screeningsToday": "Screenings Today",
+    "recentActivity": "Recent CHW Activity",
+    "areaMap": "Area Risk Map",
+    "empty": "Waiting for CHW visit data. No screenings submitted yet."
+  },
+  "flagged": {
+    "title": "Flagged Households",
+    "empty": "No high-risk households flagged. All clear.",
+    "household": "Household",
+    "area": "Area",
+    "score": "Score",
+    "risk": "Risk Level",
+    "status": "Status",
+    "lastVisit": "Last Visit",
+    "actions": "Actions"
+  },
+  "households": {
+    "title": "All Households",
+    "search": "Search households…"
+  },
+  "status": {
+    "active":   "Active",
+    "referred": "Referred",
+    "resolved": "Resolved",
+    "update":   "Update Status"
+  },
+  "risk": {
+    "low":      "Low Risk",
+    "moderate": "Moderate Risk",
+    "high":     "High Risk",
+    "critical": "Critical"
+  }
+}
